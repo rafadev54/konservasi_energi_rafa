@@ -1,0 +1,73 @@
+:root{
+  --brand:#059669; --brand-dark:#065f46; --brand-soft:#d1fae5;
+  --ink:#0f172a; --muted:#64748b; --line:#e2e8f0; --bg:#f1f5f9; --radius:16px;
+}
+body{font-family:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;background:var(--bg);color:var(--ink);}
+a{color:var(--brand);} a:hover{color:var(--brand-dark);}
+
+/* Navbar */
+.navbar-app{background:linear-gradient(120deg,var(--brand-dark),var(--brand));box-shadow:0 4px 14px rgba(5,150,105,.25);padding:.8rem 0;}
+.navbar-app.admin{background:linear-gradient(120deg,#0f172a,#334155);box-shadow:0 4px 14px rgba(15,23,42,.25);}
+.navbar-app .navbar-brand,.navbar-app .navbar-text{color:#fff;}
+.navbar-app .navbar-brand{font-weight:700;letter-spacing:-.01em;}
+.btn-nav{border:1px solid rgba(255,255,255,.5);color:#fff;border-radius:10px;font-size:.85rem;}
+.btn-nav:hover{background:rgba(255,255,255,.15);color:#fff;}
+
+/* Card */
+.card{border:0;border-radius:var(--radius);box-shadow:0 1px 3px rgba(15,23,42,.06),0 8px 24px rgba(15,23,42,.05);}
+.card-header{background:#fff;border-bottom:1px solid var(--line);border-radius:var(--radius) var(--radius) 0 0 !important;padding:1rem 1.25rem;font-weight:600;}
+.card-header.brand{background:linear-gradient(120deg,var(--brand-dark),var(--brand));color:#fff;border:0;}
+.card-header.blue{background:linear-gradient(120deg,#1d4ed8,#3b82f6);color:#fff;border:0;}
+.card-header.warn{background:#fef3c7;color:#92400e;border:0;}
+
+/* Tombol & form */
+.btn{border-radius:10px;font-weight:500;padding:.55rem 1rem;}
+.btn-sm{padding:.3rem .7rem;}
+.btn-brand{background:var(--brand);border-color:var(--brand);color:#fff;}
+.btn-brand:hover{background:var(--brand-dark);border-color:var(--brand-dark);color:#fff;}
+.btn-outline-brand{border:1.5px solid var(--brand);color:var(--brand);background:#fff;}
+.btn-outline-brand:hover{background:var(--brand);color:#fff;}
+.form-control,.form-select{border-radius:10px;border:1px solid var(--line);padding:.6rem .85rem;}
+.form-control:focus,.form-select:focus{border-color:var(--brand);box-shadow:0 0 0 .2rem rgba(5,150,105,.15);}
+.form-label{font-weight:500;font-size:.9rem;margin-bottom:.35rem;}
+.alert{border:0;border-radius:12px;}
+
+/* Tabel */
+.table{margin:0;}
+.table thead th{background:#0f172a;color:#fff;font-weight:500;font-size:.78rem;text-transform:uppercase;letter-spacing:.05em;border:0;padding:.9rem 1rem;white-space:nowrap;}
+.table td{padding:.85rem 1rem;vertical-align:middle;border-color:var(--line);}
+.table-hover tbody tr:hover{background:#f0fdf4;}
+.table-responsive{border-radius:0 0 var(--radius) var(--radius);}
+.badge{font-weight:500;padding:.45em .75em;border-radius:8px;}
+.badge-soft{background:var(--brand-soft);color:var(--brand-dark);}
+.badge-soft-blue{background:#dbeafe;color:#1e40af;}
+.badge-soft-gray{background:#e2e8f0;color:#334155;}
+.badge-ya{background:#d1fae5;color:#065f46;}
+.badge-tidak{background:#fee2e2;color:#991b1b;}
+
+/* Dashboard */
+.hero{background:linear-gradient(120deg,var(--brand-dark),var(--brand));color:#fff;border-radius:var(--radius);padding:2rem;box-shadow:0 10px 30px rgba(5,150,105,.25);}
+.hero p{opacity:.9;margin:0;}
+.stat-card{color:#fff;padding:1.3rem 1.5rem;position:relative;overflow:hidden;}
+.stat-card .stat-icon{position:absolute;right:1.2rem;top:50%;transform:translateY(-50%);font-size:3.2rem;opacity:.25;}
+.stat-card h2{font-weight:700;margin:.15rem 0 0;}
+.stat-card small{opacity:.9;text-transform:uppercase;letter-spacing:.06em;font-size:.72rem;}
+.g-blue{background:linear-gradient(135deg,#1d4ed8,#60a5fa);}
+.g-green{background:linear-gradient(135deg,#047857,#34d399);}
+.g-amber{background:linear-gradient(135deg,#d97706,#fbbf24);}
+.g-violet{background:linear-gradient(135deg,#6d28d9,#a78bfa);}
+.menu-card{text-align:center;padding:2rem 1.5rem;transition:transform .2s,box-shadow .2s;height:100%;}
+.menu-card:hover{transform:translateY(-5px);box-shadow:0 14px 34px rgba(15,23,42,.12);}
+.menu-icon{width:68px;height:68px;border-radius:20px;display:inline-flex;align-items:center;justify-content:center;font-size:1.9rem;margin-bottom:1rem;}
+.menu-card h5{font-weight:600;}
+.section-title{font-weight:700;letter-spacing:-.01em;margin-bottom:1rem;}
+
+/* Halaman login / register */
+.auth-wrap{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:2rem 1rem;
+  background:radial-gradient(circle at 15% 20%,rgba(255,255,255,.18),transparent 40%),linear-gradient(135deg,#064e3b,#10b981);}
+.auth-card{width:100%;max-width:440px;padding:2.2rem;border-radius:22px;box-shadow:0 25px 60px rgba(0,0,0,.25);}
+.auth-logo{width:64px;height:64px;border-radius:18px;background:var(--brand-soft);color:var(--brand);display:flex;align-items:center;justify-content:center;font-size:2rem;margin:0 auto 1rem;}
+.auth-card h3{font-weight:700;letter-spacing:-.02em;}
+.input-icon{position:relative;}
+.input-icon i{position:absolute;left:.9rem;top:50%;transform:translateY(-50%);color:var(--muted);}
+.input-icon .form-control{padding-left:2.5rem;}
